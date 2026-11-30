@@ -161,7 +161,6 @@ final class RekalogikaFileExtension extends Extension implements PrependExtensio
                             'dir' => $configDir,
                             'prefix' => 'Rekalogika\Domain\File\Association\Entity',
                             'is_bundle' => false,
-                            'alias' => 'RekalogikaFile',
                         ],
                     ],
                 ],
