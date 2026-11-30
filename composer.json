@@ -82,7 +82,7 @@
         "symfony/var-exporter": "^6.4 || ^7.0 || ^8.0",
         "symfony/web-profiler-bundle": "^6.2 || ^7.0 || ^8.0",
         "symfony/yaml": "^6.2 || ^7.0 || ^8.0",
-        "symplify/monorepo-builder": "^11.2.20 || ^11.3",
+        "symplify/monorepo-builder": "^12.7.2",
         "twig/extra-bundle": "^2.12|^3.0",
         "vimeo/psalm": "^6.0"
     },
