@@ -47,9 +47,9 @@ final class FileRepository implements FileRepositoryInterface, ResetInterface
     ) {}
 
     #[\Override]
-    public function reset()
+    public function reset(): void
     {
-        $this->fileCache = [];
+        $this->clear();
     }
 
     #[\Override]
