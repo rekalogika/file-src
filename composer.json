@@ -13,7 +13,7 @@
     "require": {
         "cardinalby/content-disposition": "^1.1",
         "doctrine/collections": "^2.0 || ^3.0",
-        "fileeye/mimemap": "^2.0",
+        "fileeye/mimemap": "^3.0",
         "guzzlehttp/psr7": "^2.6",
         "intervention/image": "^3.3 || ^4.0",
         "league/flysystem": "^3.16",
